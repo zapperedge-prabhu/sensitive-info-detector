@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+gunicorn
+presidio-analyzer==2.2.355
+presidio-anonymizer
+python-dotenv==1.0.1
+requests==2.32.3
+openpyxl==3.1.5
+PyMuPDF==1.24.13
+python-docx==1.1.2
+Pillow==10.4.0
+pytesseract==0.3.13
+pydantic==2.9.2
+spacy==3.8.0
